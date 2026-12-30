@@ -1,0 +1,15 @@
+{
+ "_how": "Plain name and a short description for tickers the writer may feature. A trade whose ticker isn't here is skipped and listed for you to add. Leave out very small companies: a video that names one can move its price.",
+ "EXSW": [
+  "Example Sportswear",
+  "sportswear company"
+ ],
+ "EXSE": [
+  "Example Security",
+  "cybersecurity company"
+ ],
+ "EXSO": [
+  "Example Software",
+  "software company"
+ ]
+}

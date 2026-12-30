@@ -1,0 +1,8 @@
+numpy
+pillow
+soundfile
+kokoro-onnx
+requests
+# only for --writer claude:
+# anthropic
+# pydantic

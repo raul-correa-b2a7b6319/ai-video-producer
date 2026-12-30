@@ -1,0 +1,140 @@
+[
+ {
+  "id": "evergreen-45-vs-2",
+  "company": "ExampleStock",
+  "category": "",
+  "ticker": "",
+  "side": "bought",
+  "hook": "unfair",
+  "value": 0,
+  "title": "Congress gets up to 45 days to report a stock trade. Company insiders get 2",
+  "caption": "Two groups, two very different deadlines.",
+  "lines": [
+   {
+    "say": "Congress gets up to forty five days to report a stock trade.",
+    "cap": "Congress gets up to 45 days to report a stock trade.",
+    "scene": "versus",
+    "pause": 0.05,
+    "params": {
+     "part": 1,
+     "head": "Time to report a *stock* *trade*",
+     "rows": [
+      [
+       "Congress",
+       45,
+       "days",
+       "red"
+      ],
+      [
+       "Company insiders",
+       2,
+       "business days",
+       "green"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "Company insiders get two.",
+    "cap": "Company insiders get 2.",
+    "scene": "versus",
+    "params": {
+     "part": 2,
+     "head": "Time to report a *stock* *trade*",
+     "rows": [
+      [
+       "Congress",
+       45,
+       "days",
+       "red"
+      ],
+      [
+       "Company insiders",
+       2,
+       "business days",
+       "green"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "By the time you hear about one, it can be old news. The other is still fresh.",
+    "scene": "big",
+    "params": {
+     "text": "One is old news. One is *fresh*",
+     "size": 130
+    }
+   }
+  ],
+  "facts": [
+   45,
+   2
+  ],
+  "checked": "2026-12-30",
+  "sources": [
+   "ethics.house.gov: within 30 days of notice, never later than 45 days after the trade",
+   "investor.gov: Form 4 is due within two business days"
+  ]
+ },
+ {
+  "id": "evergreen-who-is-an-insider",
+  "company": "ExampleStock",
+  "category": "",
+  "ticker": "",
+  "side": "bought",
+  "hook": "question",
+  "value": 0,
+  "title": "Who counts as an insider? It's not only the CEO",
+  "caption": "Officers, directors and anyone with more than 10% of a company's stock have to report their trades.",
+  "lines": [
+   {
+    "say": "Who has to tell the public when they trade a company's stock?",
+    "scene": "big",
+    "params": {
+     "text": "Who *has* *to* *tell* you?",
+     "size": 150
+    }
+   },
+   {
+    "say": "Its officers. Its board. And anyone who owns more than ten percent.",
+    "cap": "Its officers. Its board. And anyone who owns more than 10%.",
+    "scene": "filing",
+    "params": {
+     "head": "They all file a *Form* *4*",
+     "rows": [
+      [
+       "Officers",
+       "Yes"
+      ],
+      [
+       "Board members",
+       "Yes"
+      ],
+      [
+       "Owners of 10% or more",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "They get two business days. Then anyone can read it.",
+    "cap": "They get 2 business days. Then anyone can read it.",
+    "scene": "big",
+    "params": {
+     "text": "Then *anyone* can read it",
+     "size": 140
+    }
+   }
+  ],
+  "facts": [
+   10,
+   2,
+   4
+  ],
+  "checked": "2026-12-30",
+  "sources": [
+   "investor.gov bulletin on Forms 3, 4 and 5"
+  ]
+ }
+]

@@ -1,0 +1,61 @@
+platform,title,posted_at,duration_s,views,likes,comments,shares,saves,avg_watch_s,skip_rate_pct,link_clicks,follows,hook
+youtube,SAMPLE Someone just bought $38 million of this paint company,2027-01-04T18:00:00,39,764,25,0,11,5,22.8,,,4,mystery_company
+tiktok,SAMPLE Someone just bought $7 million of Example pizza Co,2027-01-05T18:00:00,16,83,2,0,1,0,,,,1,names_company
+instagram,SAMPLE Congress gets 45 days while they trade 51 million in shoe,2027-01-06T18:00:00,39,313,8,3,3,1,25.0,,,0,unfair
+youtube,SAMPLE Who buys 57 million of a pizza maker at once?,2027-01-07T18:00:00,11,517,16,2,4,3,6.8,,,2,question
+tiktok,SAMPLE Someone just bought $43 million of this toy company,2027-01-08T18:00:00,21,501,24,3,2,10,,,,1,mystery_company
+instagram,SAMPLE Someone just bought $45 million of Example paint Co,2027-01-09T18:00:00,38,313,8,0,1,3,19.9,,,0,names_company
+youtube,SAMPLE Someone just bought $11 million of this candle company,2027-01-10T18:00:00,39,2093,77,13,20,23,28.9,,,5,mystery_company
+tiktok,SAMPLE Congress gets 45 days while they trade 19 million in boat,2027-01-11T18:00:00,30,228,3,2,2,1,,,,1,unfair
+instagram,SAMPLE Someone just bought $44 million of this toy company,2027-01-12T18:00:00,29,869,30,8,2,7,15.7,,,1,mystery_company
+youtube,SAMPLE Someone just bought $7 million of Example toy Co,2027-01-13T18:00:00,27,809,25,4,5,6,16.4,,,2,names_company
+tiktok,SAMPLE Congress gets 45 days while they trade 48 million in toy,2027-01-14T18:00:00,27,338,12,2,3,0,,,,1,unfair
+instagram,SAMPLE Someone just bought $11 million of this boat company,2027-01-15T18:00:00,27,1783,64,8,14,20,16.3,,,4,mystery_company
+youtube,SAMPLE Who buys 39 million of a toy maker at once?,2027-01-16T18:00:00,13,312,10,3,1,2,6.7,,,0,question
+tiktok,SAMPLE Congress gets 45 days while they trade 34 million in pizza,2027-01-17T18:00:00,26,1040,25,8,6,12,,,,3,unfair
+instagram,SAMPLE Someone just bought $33 million of Example candle Co,2027-01-18T18:00:00,11,1807,53,6,9,15,5.9,,,4,names_company
+youtube,SAMPLE Someone just bought $59 million of this candle company,2027-01-19T18:00:00,21,557,14,3,6,7,10.3,,,1,mystery_company
+tiktok,SAMPLE Congress gets 45 days while they trade 47 million in toy,2027-01-20T18:00:00,25,101,2,0,0,3,,,,0,unfair
+instagram,SAMPLE Someone just bought $21 million of Example boat Co,2027-01-21T18:00:00,36,925,22,5,7,10,22.2,,,0,names_company
+youtube,SAMPLE Congress gets 45 days while they trade 46 million in shoe,2027-01-22T18:00:00,32,338,9,2,3,3,21.2,,,1,unfair
+tiktok,SAMPLE Someone just bought $45 million of this shoe company,2027-01-23T18:00:00,15,1079,44,9,13,12,,,,3,mystery_company
+instagram,SAMPLE Someone just bought $45 million of Example bike Co,2027-01-24T18:00:00,36,625,24,4,2,7,15.2,,,1,names_company
+youtube,SAMPLE Someone just bought $9 million of Example toy Co,2027-01-25T18:00:00,37,1662,59,9,8,14,15.8,,,4,names_company
+tiktok,SAMPLE Someone just bought $6 million of this tent company,2027-01-26T18:00:00,25,754,24,1,9,10,,,,1,mystery_company
+instagram,SAMPLE Who buys 2 million of a pizza maker at once?,2027-01-27T18:00:00,18,95,1,0,0,0,8.0,,,0,question
+youtube,SAMPLE Who buys 10 million of a shoe maker at once?,2027-01-28T18:00:00,34,312,10,2,1,6,10.8,,,1,question
+tiktok,SAMPLE Who buys 24 million of a bike maker at once?,2027-01-29T18:00:00,19,177,5,0,0,0,,,,0,question
+instagram,SAMPLE Congress gets 45 days while they trade 43 million in bike,2027-01-30T18:00:00,38,233,3,0,0,2,21.0,,,0,unfair
+youtube,SAMPLE Who buys 26 million of a pizza maker at once?,2027-01-31T18:00:00,39,240,4,1,0,2,16.1,,,0,question
+tiktok,SAMPLE Someone just bought $43 million of Example paint Co,2027-02-01T18:00:00,23,1310,42,4,10,5,,,,4,names_company
+instagram,SAMPLE Congress gets 45 days while they trade 22 million in toy,2027-02-02T18:00:00,11,720,23,1,3,6,5.6,,,1,unfair
+youtube,SAMPLE Someone just bought $35 million of this candle company,2027-02-03T18:00:00,11,564,23,5,5,8,7.7,,,2,mystery_company
+tiktok,SAMPLE Someone just bought $12 million of Example tent Co,2027-02-04T18:00:00,16,135,1,0,1,0,,,,0,names_company
+instagram,SAMPLE Someone just bought $29 million of this shoe company,2027-02-05T18:00:00,24,389,9,2,3,5,9.7,,,0,mystery_company
+youtube,SAMPLE Someone just bought $56 million of this pizza company,2027-02-06T18:00:00,18,301,11,1,0,3,8.3,,,1,mystery_company
+tiktok,SAMPLE Someone just bought $5 million of this bike company,2027-02-07T18:00:00,37,199,7,0,2,1,,,,0,mystery_company
+instagram,SAMPLE Who buys 24 million of a tent maker at once?,2027-02-08T18:00:00,19,83,1,0,0,0,10.0,,,0,question
+youtube,SAMPLE Who buys 55 million of a paint maker at once?,2027-02-09T18:00:00,30,23,0,0,0,1,13.0,,,0,question
+tiktok,SAMPLE Someone just bought $25 million of Example tent Co,2027-02-10T18:00:00,39,93,3,0,0,0,,,,0,names_company
+instagram,SAMPLE Someone just bought $29 million of this bike company,2027-02-11T18:00:00,10,576,26,2,5,6,7.7,,,1,mystery_company
+youtube,SAMPLE Who buys 15 million of a bike maker at once?,2027-02-12T18:00:00,28,51,0,1,0,0,11.9,,,1,question
+tiktok,SAMPLE Someone just bought $47 million of Example toy Co,2027-02-13T18:00:00,28,57,3,0,0,0,,,,0,names_company
+instagram,SAMPLE Someone just bought $33 million of this toy company,2027-02-14T18:00:00,11,210,5,0,3,1,6.5,,,0,mystery_company
+youtube,SAMPLE Who buys 13 million of a toy maker at once?,2027-02-15T18:00:00,9,150,3,0,2,1,4.7,,,0,question
+tiktok,SAMPLE Someone just bought $55 million of this bike company,2027-02-16T18:00:00,27,732,27,2,8,5,,,,2,mystery_company
+instagram,SAMPLE Congress gets 45 days while they trade 48 million in boat,2027-02-17T18:00:00,36,211,5,0,1,3,16.5,,,0,unfair
+youtube,SAMPLE Someone just bought $57 million of Example bike Co,2027-02-18T18:00:00,22,477,15,1,4,1,8.7,,,1,names_company
+tiktok,SAMPLE Congress gets 45 days while they trade 44 million in shoe,2027-02-19T18:00:00,17,121,3,2,0,1,,,,1,unfair
+instagram,SAMPLE Who buys 14 million of a tent maker at once?,2027-02-20T18:00:00,32,459,13,1,2,5,9.3,,,1,question
+youtube,SAMPLE Congress gets 45 days while they trade 37 million in pizza,2027-02-21T18:00:00,36,191,3,2,0,1,20.3,,,0,unfair
+tiktok,SAMPLE Who buys 42 million of a pizza maker at once?,2027-02-22T18:00:00,27,90,2,0,1,1,,,,1,question
+instagram,SAMPLE Who buys 49 million of a toy maker at once?,2027-02-23T18:00:00,25,133,2,0,1,0,11.0,,,0,question
+youtube,SAMPLE Who buys 7 million of a boat maker at once?,2027-02-24T18:00:00,11,74,0,1,0,0,3.6,,,0,question
+tiktok,SAMPLE Someone just bought $29 million of this shoe company,2027-02-25T18:00:00,29,781,29,7,11,8,,,,1,mystery_company
+instagram,SAMPLE Congress gets 45 days while they trade 12 million in paint,2027-02-26T18:00:00,20,592,26,1,4,4,8.3,,,0,unfair
+youtube,SAMPLE Someone just bought $46 million of Example candle Co,2027-02-27T18:00:00,33,136,4,2,1,3,17.6,,,1,names_company
+tiktok,SAMPLE Someone just bought $53 million of this boat company,2027-02-28T18:00:00,31,1019,39,2,9,12,,,,3,mystery_company
+instagram,SAMPLE Someone just bought $33 million of this toy company,2027-03-01T18:00:00,23,603,21,4,8,7,12.5,,,3,mystery_company
+youtube,SAMPLE Someone just bought $52 million of Example shoe Co,2027-03-02T18:00:00,37,1795,57,8,8,11,16.4,,,1,names_company
+tiktok,SAMPLE Congress gets 45 days while they trade 50 million in tent,2027-03-03T18:00:00,11,66,3,0,2,2,,,,0,unfair
+instagram,SAMPLE Congress gets 45 days while they trade 59 million in toy,2027-03-04T18:00:00,36,630,22,5,4,2,22.5,,,3,unfair

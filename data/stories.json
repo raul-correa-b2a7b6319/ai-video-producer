@@ -1,0 +1,494 @@
+[
+ {
+  "id": "sample-sportswear",
+  "company": "Example Sportswear",
+  "category": "sportswear company",
+  "ticker": "EXSW",
+  "side": "bought",
+  "value": 18400000,
+  "days": [
+   [
+    "Dec",
+    14,
+    "$12M"
+   ],
+   [
+    "Dec",
+    15,
+    "$6.4M"
+   ]
+  ],
+  "price": {
+   "say": "The stock trades around eight dollars.",
+   "cap": "The stock trades around $8.",
+   "show": "~$8",
+   "sub": "a share, made up"
+  },
+  "buyer": {
+   "name": "Sample Capital",
+   "initials": "SC",
+   "say": "Sample Capital. It's an investment firm run by Jordan Doe.",
+   "rows": [
+    [
+     "Run by",
+     "Jordan Doe"
+    ],
+    [
+     "Who they are",
+     "Investment firm"
+    ]
+   ],
+   "short_say": "It's Sample Capital, an investment firm run by Jordan Doe.",
+   "short_cap": "It's Sample Capital, an investment firm run by Jordan Doe."
+  },
+  "filing": {
+   "say": "Two point three million shares. And they were already a ten percent owner.",
+   "cap": "2.3 million shares. And they were already a 10% owner.",
+   "rows": [
+    [
+     "Shares bought",
+     "2,300,000"
+    ],
+    [
+     "Total paid",
+     "$18.4 million"
+    ],
+    [
+     "Role on the form",
+     "10% owner"
+    ],
+    [
+     "Form filed",
+     "Dec 18, 2026"
+    ]
+   ]
+  },
+  "facts": [
+   18400000,
+   12000000,
+   6400000,
+   2300000,
+   2.3,
+   8,
+   10,
+   2,
+   14,
+   15,
+   18,
+   2026
+  ],
+  "screenshot": null,
+  "checked": "made up",
+  "good_until": "2099-12-31",
+  "sources": [
+   "Invented for this public copy"
+  ]
+ },
+ {
+  "id": "sample-trade-school",
+  "company": "Example Schools",
+  "category": "trade school company",
+  "ticker": "EXSC",
+  "side": "bought",
+  "value": 9600000,
+  "span": 5,
+  "days": [
+   [
+    "Dec",
+    14,
+    "first"
+   ],
+   [
+    "Dec",
+    18,
+    "last"
+   ]
+  ],
+  "price": null,
+  "buyer": {
+   "name": "Placeholder Partners",
+   "initials": "PP",
+   "say": "It's Placeholder Partners, an investment firm. The form lists it as a director.",
+   "rows": [
+    [
+     "Who they are",
+     "Investment firm"
+    ],
+    [
+     "Role on the form",
+     "Director"
+    ]
+   ]
+  },
+  "filing": {
+   "say": "Four hundred thousand shares, straight from the filing.",
+   "cap": "400 thousand shares, straight from the filing.",
+   "rows": [
+    [
+     "Shares bought",
+     "400,000"
+    ],
+    [
+     "Total paid",
+     "$9.6 million"
+    ],
+    [
+     "Role on the form",
+     "Director"
+    ]
+   ]
+  },
+  "facts": [
+   9600000,
+   400000,
+   14,
+   18,
+   5
+  ],
+  "screenshot": null,
+  "checked": "made up",
+  "good_until": "2099-12-31",
+  "sources": [
+   "Invented for this public copy"
+  ]
+ },
+ {
+  "id": "sample-chip-ceo",
+  "company": "Example Chips",
+  "category": "chip company",
+  "ticker": "EXCH",
+  "side": "bought",
+  "value": 2960000,
+  "hook": "ceo_buys",
+  "title": "The CEO of this chip company just bought almost $3 million of its stock",
+  "caption": "A made-up CEO bought 40,000 made-up shares.",
+  "days": [
+   [
+    "Dec",
+    15,
+    "$2.9M"
+   ]
+  ],
+  "price": null,
+  "lines": [
+   {
+    "say": "The CEO of this chip company just bought almost three million dollars of its stock.",
+    "cap": "The CEO of this chip company just bought almost $3 million of its stock.",
+    "scene": "hidden_buy",
+    "params": {
+     "head": "This CEO *bought* almost *$3 million* of stock",
+     "category": "chip company",
+     "value": 2960000,
+     "side": "bought"
+    }
+   },
+   {
+    "say": "And it wasn't on a preset plan.",
+    "scene": "filing",
+    "params": {
+     "head": "What the *filing* says",
+     "rows": [
+      [
+       "Who",
+       "Alex Sample"
+      ],
+      [
+       "Role",
+       "CEO"
+      ],
+      [
+       "Shares bought",
+       "40,000"
+      ],
+      [
+       "Preset plan",
+       "No"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The company? Example Chips.",
+    "scene": "reveal",
+    "pause": 0.2,
+    "params": {
+     "head": "The company?",
+     "company": "Example Chips",
+     "ticker": "EXCH"
+    }
+   },
+   {
+    "say": "Don't just copy it. CEOs get it wrong too.",
+    "scene": "caution",
+    "params": {
+     "head": "Don't just *copy* *it*",
+     "sub": "CEOs get it wrong too"
+    }
+   }
+  ],
+  "facts": [
+   2960000,
+   3000000,
+   40000,
+   15,
+   2026
+  ],
+  "screenshot": null,
+  "checked": "made up",
+  "good_until": "2099-12-31",
+  "sources": [
+   "Invented for this public copy"
+  ]
+ },
+ {
+  "id": "sample-two-founders",
+  "company": "Example Software",
+  "category": "software company",
+  "ticker": "EXSO",
+  "side": "bought",
+  "value": 0,
+  "hook": "founders_split",
+  "title": "One founder keeps buying this software company. The other keeps selling",
+  "caption": "Two made-up founders. Both trades run on plans set up in advance.",
+  "lines": [
+   {
+    "say": "Two people started this software company.",
+    "scene": "split",
+    "params": {
+     "head": "Two people started *this* *company*",
+     "show": 2,
+     "cards": [
+      {
+       "who": "Co-founder",
+       "name": "Founder one",
+       "does": "?",
+       "color": "blank"
+      },
+      {
+       "who": "Co-founder",
+       "name": "Founder two",
+       "does": "?",
+       "color": "blank"
+      }
+     ]
+    }
+   },
+   {
+    "say": "One bought its stock twenty trading days in a row.",
+    "cap": "One bought its stock 20 trading days in a row.",
+    "scene": "streak",
+    "params": {
+     "head": "One keeps *buying*",
+     "n": 20,
+     "label": "{n} trading days"
+    }
+   },
+   {
+    "say": "The other keeps selling.",
+    "scene": "split",
+    "params": {
+     "head": "The other keeps *selling*",
+     "show": 2,
+     "cards": [
+      {
+       "who": "Co-founder, now CEO",
+       "name": "Casey Example",
+       "does": "BUYING",
+       "color": "green"
+      },
+      {
+       "who": "Co-founder",
+       "name": "Robin Sample",
+       "does": "SELLING",
+       "color": "red"
+      }
+     ]
+    }
+   },
+   {
+    "say": "The company? Example Software.",
+    "scene": "reveal",
+    "pause": 0.15,
+    "params": {
+     "head": "The company?",
+     "company": "Example Software",
+     "ticker": "EXSO"
+    }
+   },
+   {
+    "say": "The catch? Both set these trades up months ago.",
+    "scene": "caution",
+    "params": {
+     "head": "Both set these trades up *months* *ago*",
+     "sub": "Preset plans. The filings don't give a reason."
+    }
+   }
+  ],
+  "facts": [
+   20,
+   2
+  ],
+  "screenshot": null,
+  "checked": "made up",
+  "good_until": "2099-12-31",
+  "sources": [
+   "Invented for this public copy"
+  ]
+ },
+ {
+  "id": "sample-security-ceo",
+  "company": "Example Security",
+  "category": "cybersecurity company",
+  "ticker": "EXSE",
+  "side": "sold",
+  "value": 42000000,
+  "hook": "scary_then_detail",
+  "title": "This CEO sold $42 million of stock in one month. Here's the catch",
+  "caption": "A made-up CEO sold about $42 million. The filings point to taxes and a preset plan.",
+  "lines": [
+   {
+    "say": "This CEO sold forty two million dollars of stock in one month.",
+    "cap": "This CEO sold $42 million of stock in one month.",
+    "scene": "hidden_buy",
+    "params": {
+     "head": "This CEO *sold* *$42 million* in one month",
+     "category": "cybersecurity company",
+     "value": 42000000,
+     "side": "sold"
+    }
+   },
+   {
+    "say": "Sounds scary. But some of it covered taxes, and the rest was planned back in January.",
+    "scene": "caution",
+    "params": {
+     "head": "Some covered *taxes.* The rest was *planned*",
+     "sub": "The filings mention a plan set in January 2026"
+    }
+   },
+   {
+    "say": "And the CEO still holds five million shares.",
+    "cap": "And the CEO still holds 5 million shares.",
+    "scene": "filing",
+    "params": {
+     "head": "What the *filings* say",
+     "rows": [
+      [
+       "Sold in December",
+       "$42 million"
+      ],
+      [
+       "Reasons given",
+       "Taxes and a preset plan"
+      ],
+      [
+       "Still holds",
+       "5M shares"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The company? Example Security.",
+    "scene": "reveal",
+    "pause": 0.25,
+    "params": {
+     "head": "The company?",
+     "company": "Example Security",
+     "ticker": "EXSE"
+    }
+   }
+  ],
+  "facts": [
+   42000000,
+   5000000,
+   2026
+  ],
+  "screenshot": null,
+  "checked": "made up",
+  "good_until": "2099-12-31",
+  "sources": [
+   "Invented for this public copy"
+  ]
+ },
+ {
+  "id": "sample-shop-director",
+  "company": "Example Shop",
+  "category": "online shopping company",
+  "ticker": "EXSH",
+  "side": "bought",
+  "value": 4200000,
+  "hook": "tiny_to_big",
+  "title": "This board member owned 600 shares. Then came a $4.2 million buy",
+  "caption": "A made-up director went from 600 shares to 3,600.",
+  "lines": [
+   {
+    "say": "This board member owned just six hundred shares.",
+    "cap": "This board member owned just 600 shares.",
+    "scene": "big",
+    "params": {
+     "text": "Owned just *600* *shares*",
+     "size": 150
+    }
+   },
+   {
+    "say": "Then came a four point two million dollar buy.",
+    "cap": "Then came a $4.2 million buy.",
+    "scene": "hidden_buy",
+    "params": {
+     "head": "Then came a *$4.2 million* buy",
+     "category": "online shopping company",
+     "value": 4200000,
+     "side": "bought"
+    }
+   },
+   {
+    "say": "Now it's three thousand six hundred shares. The filing doesn't say why.",
+    "cap": "Now it's 3,600 shares. The filing doesn't say why.",
+    "scene": "filing",
+    "params": {
+     "head": "Straight from the *filing*",
+     "rows": [
+      [
+       "Shares before",
+       "600"
+      ],
+      [
+       "Shares bought",
+       "3,000"
+      ],
+      [
+       "Shares after",
+       "3,600"
+      ],
+      [
+       "Reason given",
+       "None"
+      ]
+     ]
+    }
+   },
+   {
+    "say": "The company? Example Shop, a big online store.",
+    "scene": "reveal",
+    "pause": 0.2,
+    "params": {
+     "head": "The company?",
+     "company": "Example Shop",
+     "ticker": "EXSH"
+    }
+   }
+  ],
+  "facts": [
+   600,
+   3000,
+   3600,
+   4200000
+  ],
+  "screenshot": null,
+  "checked": "made up",
+  "good_until": "2099-12-31",
+  "sources": [
+   "Invented for this public copy"
+  ]
+ }
+]

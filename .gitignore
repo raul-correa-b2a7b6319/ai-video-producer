@@ -1,0 +1,8 @@
+.env
+out/
+models/
+data/real/
+data/made.csv
+__pycache__/
+*.onnx
+*.bin
